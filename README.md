@@ -2,9 +2,8 @@
 
 A free study guide for the CompTIA Security+ exam (SY0-701), written in plain language for people who are new to cybersecurity.
 
-**[Open the study guide](https://YOUR-NAME.github.io/YOUR-REPOSITORY/)**
+**[Open the study guide](https://rohithrajbaskaran.github.io/security_plus_sy07/)**
 
-![Security+ from the ground up](cover.png)
 
 ## What's inside
 
